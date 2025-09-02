@@ -1,6 +1,7 @@
 <p align="center">
   <img src="https://avatars.githubusercontent.com/u/138057124?s=200&v=4" width="150" />
 </p>
-<h1 align="center">ParsonLabs Music</h1>
+<h1 align="center">Lexer</h1>
 
 <p align="center">Lexer / Tokeniser / Scanner Phase 1 in a Compiler / Interpreter — Converting Raw Source Code into Tokens </p>
+
